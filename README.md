@@ -1,5 +1,6 @@
 # 💫 About Me:
-B-tech in Computer Engineering student in Pune.
+B-tech in Computer Engineering.
+📍Pune.
 
 
 # 💻 Tech Stack:
